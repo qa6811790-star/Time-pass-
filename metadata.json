@@ -1,0 +1,6 @@
+{
+  "name": "DREAM GIRLS 3D",
+  "description": "A luxury 3D romance story game featuring fictional adult female characters, interactive modern villa environments, branching dialogues, and cinematic lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
